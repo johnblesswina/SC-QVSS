@@ -1,0 +1,32 @@
+[
+ {
+  "name": "semantic layer, compressed",
+  "key_bits": 1.85366943359375,
+  "qubits": 4.980024821357355,
+  "psnr": 39.91434635457232
+ },
+ {
+  "name": "JPEG 2000, lossy",
+  "key_bits": 1.85366943359375,
+  "qubits": 4.980024821357355,
+  "psnr": 44.857382493815884
+ },
+ {
+  "name": "JPEG 2000, lossless",
+  "key_bits": 4.208519287109375,
+  "qubits": 9.98418057946021,
+  "psnr": null
+ },
+ {
+  "name": "uncompressed pixels",
+  "key_bits": 8.0,
+  "qubits": 17.4663160797232,
+  "psnr": null
+ },
+ {
+  "name": "semantic layer and remainder",
+  "key_bits": 8.339850002884624,
+  "qubits": 18.11641673043603,
+  "psnr": null
+ }
+]

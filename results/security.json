@@ -1,0 +1,97 @@
+{
+ "two_share_views_identical_for_all_secrets": true,
+ "third_share_always_codeword": true,
+ "decoy_error_worst_device": {
+  "none": {
+   "Z": 0.011675,
+   "X": 0.012275
+  },
+  "Z": {
+   "Z": 0.011775,
+   "X": 0.5
+  },
+  "X": {
+   "Z": 0.5,
+   "X": 0.012375
+  },
+  "flip": {
+   "Z": 0.988325,
+   "X": 0.012275
+  }
+ },
+ "decoy_test": {
+  "1024": {
+   "threshold": 0.033203125,
+   "min_fraction_caught_99_9": 0.1075,
+   "bits_exposed_at_that_fraction": 0.011556249999999999,
+   "individual_attack_info_at_threshold": 0.011925939231688498,
+   "overhead_qubits_per_pixel": 0.015625,
+   "power_5pct": 0.63793117078777,
+   "power_10pct": 0.9973760554324382,
+   "power_full": 1.0
+  },
+  "4096": {
+   "threshold": 0.0224609375,
+   "min_fraction_caught_99_9": 0.0445,
+   "bits_exposed_at_that_fraction": 0.00198025,
+   "individual_attack_info_at_threshold": 0.0055711930471232796,
+   "overhead_qubits_per_pixel": 0.0625,
+   "power_5pct": 0.9999127599317736,
+   "power_10pct": 1.0,
+   "power_full": 1.0
+  },
+  "16384": {
+   "threshold": 0.017578125,
+   "min_fraction_caught_99_9": 0.02,
+   "bits_exposed_at_that_fraction": 0.0004,
+   "individual_attack_info_at_threshold": 0.0034447013222503875,
+   "overhead_qubits_per_pixel": 0.25,
+   "power_5pct": 1.0,
+   "power_10pct": 1.0,
+   "power_full": 1.0
+  }
+ },
+ "staged_abort_rate": {
+  "0": 0.0001,
+  "0.02": 0.65275,
+  "0.05": 1.0,
+  "0.1": 1.0,
+  "1.0": 1.0
+ },
+ "mac_forgeries_accepted": "0/20000",
+ "map_frame": {
+  "FakeSherbrooke": {
+   "code": "8+6 detect",
+   "frame_ok_first_try": 0.9998479879338601
+  },
+  "FakeBrisbane": {
+   "code": "8+6 detect",
+   "frame_ok_first_try": 0.9991792266856239
+  },
+  "FakeKyiv": {
+   "code": "8+6 detect",
+   "frame_ok_first_try": 0.9999052729096228
+  },
+  "FakeTorino": {
+   "code": "8+6 detect",
+   "frame_ok_first_try": 0.9997126690715374
+  },
+  "FakeMarrakesh": {
+   "code": "8+6 detect",
+   "frame_ok_first_try": 0.9999898400179443
+  },
+  "FakeFez": {
+   "code": "8+6 detect",
+   "frame_ok_first_try": 0.9999789570904524
+  }
+ },
+ "map_spy_auc": {
+  "raster_order": 0.7907832463582358,
+  "secret_order": 0.49894950866699217,
+  "codes": [
+   "8+5d acc 0.887",
+   "6+4d acc 0.912"
+  ],
+  "note": "0.5 = guessing"
+ }
+}
