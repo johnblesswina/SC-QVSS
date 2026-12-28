@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "Code for: Loss-tolerant quantum visual secret sharing lets receivers check image shares but does not outperform compressed quantum key distribution"
+message: "If you use this software, please cite it. The article is in preparation."
+type: software
+authors:
+  - given-names: John Blesswin
+    family-names: A
+    affiliation: "SRM Institute of Science and Technology, Kattankulathur, India"
+  - given-names: Suresh
+    family-names: Sankaranarayanan
+    affiliation: "King Faisal University, Al Ahsa, Saudi Arabia"
+license: MIT
+version: "1.0.0"
