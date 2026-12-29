@@ -1,5 +1,5 @@
 """Masked semantic shares: pixel = 81a + 9b + r with a in 0..3 and b, r in 0..8, each shared additively
-with fresh uniform masks, and the QKD cost of each representation (Supplementary Table S5)."""
+with fresh uniform masks, and the QKD cost of each representation (Supplementary Table S8)."""
 import io, json, os
 from multiprocessing import Pool
 import numpy as np

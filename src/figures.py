@@ -27,7 +27,7 @@ T=lambda x,y,t,**k: ax.text(x,y,t,**{**dict(fontsize=7.4,color=INK,ha='center',v
 T(2,103,r'$\bf{a}$   Proposed: loss-tolerant, share-checked quantum visual secret sharing',ha='left',fontsize=9.5)
 pic(2,64,15,'im'); T(9.5,61.6,'Secret image'); T(9.5,82.2,'Camera or\nscanner'); arr((17.6,71.5),(22,71.5))
 ax.add_patch(FancyBboxPatch((22,45),30,53,boxstyle='round,pad=0,rounding_size=1.5',fc='#fafafa',ec='#bbbbbb',lw=.8)); T(37,95,'Dealer (edge gateway)',weight='bold')
-for y,t in ((81,'1  Send random qubits;\nkeep those that arrive'),(66,'2  Announce check bits:\nmasks $s_1$, $s_2$'),(51,'3  Encode pixel as $x$;\n$s_3=x\\oplus s_1\\oplus s_2$')): box(24.5,y,25,10.5,t,O)
+for y,t in ((81,'1  Send random qubits;\nshuffle those that arrive'),(66,'2  Announce check bits:\nmasks $s_1$, $s_2$'),(51,'3  Encode pixel as $x$;\n$s_3=x\\oplus s_1\\oplus s_2$')): box(24.5,y,25,10.5,t,O)
 arr((37,81),(37,76.7)); arr((37,66),(37,61.7))
 for i,(y,k,n) in enumerate(((83,'s1','$s_1$'),(66,'s2','$s_2$'),(49,'s3','$s_3$'))):
     arr((52.5,y+6),(84,y+6),O,lw=1.6); pic(86,y,12,k); T(92,y-2.2,f'Share {i+1}'); arr((98.6,y+6),(102,y+6)); box(102,y+.8,17,10.4,f'Receiver {i+1}\nchecks own share',O,fs=6.6); arr((119.4,y+6),(125,71.5+(1-i)*2.6))
