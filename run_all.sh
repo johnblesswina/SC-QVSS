@@ -12,4 +12,5 @@ $PY src/final_exp.py          # Table 2, whole-mask and QKD costs
 $PY src/unprotected.py        # unprotected reference
 $PY src/visuals.py            # images, SSIM, share statistics (Supplementary Tables S1-S2)
 $PY src/loss_tolerant.py      # masks from arrived qubits: secrecy check, simulation, cost (Figure 6, Supplementary Tables S3-S4)
+$PY src/complexity.py       # classical work and run time (Supplementary Table S7)
 $PY src/figures.py            # Figures 1-6, S1-S5

@@ -37,6 +37,7 @@ To repeat the ultrasound tests on 200 further patients with unchanged settings (
 | `unprotected.py` | Reference: one unprotected qubit per bit per share |
 | `visuals.py` | Shares and recovered images, SSIM, share statistics |
 | `loss_tolerant.py` | Masks built from arrived qubits: secrecy check, single-qubit simulation, cost |
+| `complexity.py` | XOR operations per pixel and run time against image size (times depend on the computer) |
 | `figures.py` | Figures 1 to 6 and Supplementary Figures S1 to S5 |
 | `confirm.py` | Compares the main and confirmation patients |
 
