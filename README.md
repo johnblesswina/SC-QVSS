@@ -32,11 +32,14 @@ To repeat the ultrasound tests on 200 further patients with unchanged settings (
 | `tumour_exp.py`, `tumour_pershare.py` | Region protection on ultrasound: 100 tuning and 200 test patients |
 | `security.py` | Share secrecy, test qubits, authentication, position hiding |
 | `qkd_compare.py` | QKD cost with finite-key bound; region protection over QKD |
-| `semantic.py` | Masked semantic shares and Supplementary Table S5 |
+| `semantic.py` | Masked semantic shares and Supplementary Table S8 |
 | `final_exp.py` | Main comparison, with and without channel loss |
 | `unprotected.py` | Reference: one unprotected qubit per bit per share |
 | `visuals.py` | Shares and recovered images, SSIM, share statistics |
 | `loss_tolerant.py` | Masks built from arrived qubits: secrecy check, single-qubit simulation, cost |
+| `intervals.py` | 95% confidence intervals across patients |
+| `error_sweep.py` | Main comparison for error rates from 0.1% to 5% |
+| `shuffle.py` | Mask stage qubit by qubit with the shuffle, and an eavesdropper who measures one stretch of both masks |
 | `complexity.py` | XOR operations per pixel and run time against image size (times depend on the computer) |
 | `figures.py` | Figures 1 to 6 and Supplementary Figures S1 to S5 |
 | `confirm.py` | Compares the main and confirmation patients |
