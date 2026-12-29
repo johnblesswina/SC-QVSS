@@ -1,0 +1,92 @@
+{
+ "attack": {
+  "10|0.01|in order": {
+   "whole_pixels": 541.2,
+   "bits": 2708.8,
+   "share_of_bits": 0.0082666015625,
+   "test_error": 0.01736428453912876
+  },
+  "10|0.01|shuffled": {
+   "whole_pixels": 0.0,
+   "bits": 54.6,
+   "share_of_bits": 0.0001666259765625,
+   "test_error": 0.017732442556238168
+  },
+  "10|0.02|in order": {
+   "whole_pixels": 1147.4,
+   "bits": 5739.2,
+   "share_of_bits": 0.0175146484375,
+   "test_error": 0.022600269059940704
+  },
+  "10|0.02|shuffled": {
+   "whole_pixels": 0.0,
+   "bits": 198.8,
+   "share_of_bits": 0.0006066894531250001,
+   "test_error": 0.02214810544718591
+  },
+  "10|0.0445|in order": {
+   "whole_pixels": 2634.8,
+   "bits": 13176.6,
+   "share_of_bits": 0.0402117919921875,
+   "test_error": 0.03363548676311835
+  },
+  "10|0.0445|shuffled": {
+   "whole_pixels": 0.0,
+   "bits": 1028.8,
+   "share_of_bits": 0.0031396484375,
+   "test_error": 0.0357748204400126
+  },
+  "20|0.01|in order": {
+   "whole_pixels": 543.0,
+   "bits": 4347.0,
+   "share_of_bits": 0.008291244506835938,
+   "test_error": 0.018638720745173108
+  },
+  "20|0.01|shuffled": {
+   "whole_pixels": 0.0,
+   "bits": 93.4,
+   "share_of_bits": 0.0001781463623046875,
+   "test_error": 0.019011228475561675
+  },
+  "20|0.02|in order": {
+   "whole_pixels": 1079.4,
+   "bits": 8638.8,
+   "share_of_bits": 0.016477203369140624,
+   "test_error": 0.02243720451446797
+  },
+  "20|0.02|shuffled": {
+   "whole_pixels": 0.0,
+   "bits": 364.6,
+   "share_of_bits": 0.0006954193115234375,
+   "test_error": 0.021983269191153686
+  },
+  "20|0.0445|in order": {
+   "whole_pixels": 2429.8,
+   "bits": 19442.8,
+   "share_of_bits": 0.037084197998046874,
+   "test_error": 0.03503131922930367
+  },
+  "20|0.0445|shuffled": {
+   "whole_pixels": 0.0,
+   "bits": 1850.8,
+   "share_of_bits": 0.003530120849609375,
+   "test_error": 0.0323523913406691
+  }
+ },
+ "images": {
+  "10": {
+   "psnr": 40.31596825164597,
+   "ssim": 0.9695194748140911,
+   "qubits": 15.941850611368816
+  },
+  "20": {
+   "psnr": 65.05460145189166,
+   "ssim": 0.9999625922005628,
+   "qubits": 29.144615503946937
+  }
+ },
+ "supply": {
+  "10": 0.010474122473041358,
+  "20": 0.011068533911340106
+ }
+}
