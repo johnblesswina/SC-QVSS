@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Code for: Loss-tolerant quantum visual secret sharing lets receivers check image shares but does not outperform compressed quantum key distribution"
+title: "Code for: Loss-tolerant quantum visual secret sharing with self-checking image shares compared with quantum key distribution"
 message: "If you use this software, please cite it. The article is in preparation."
 type: software
 authors:

@@ -1,6 +1,6 @@
 # Quantum image sharing: direct qubits or quantum key distribution?
 
-Code for "Loss-tolerant quantum visual secret sharing lets receivers check image shares but does not outperform compressed quantum key distribution" (in preparation).
+Code for "Loss-tolerant quantum visual secret sharing with self-checking image shares compared with quantum key distribution" (in preparation).
 
 Code and results for SC-QVSS (share-checked quantum visual secret sharing) and its comparison with QKD-based sharing. The two ways to share a grayscale image among three parties, all of whom are needed to recover it, are:
 
