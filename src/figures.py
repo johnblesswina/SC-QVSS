@@ -75,6 +75,8 @@ def grid(rows,name,h):     # rows: (label, image id, budget)
     save(name)
 grid([(f'{b} qubits',US,b) for b in (4,8,12)],'FigureS2',4.7); grid([(f'Patient {n+2}',i,8) for n,i in enumerate(V['example_patients'][1:])],'FigureS3',4.7)
 NAT=['brick','camera','cell','microaneurysms','moon']; grid([(n.capitalize(),n,8) for n in NAT],'FigureS4',7.7)     # astronaut left out: recognisable person
+# Fig S6 brain MRI
+Z={**{k:Z[k] for k in Z.files},**np.load(f'{H}/../results/mri.npz')}; grid([(t,i,8) for t,i in zip(('Meningioma','Glioma','Pituitary tumour'),R('mri.json')['examples'])],'FigureS6',4.7)
 # Fig S1 histograms
 fig,axs=plt.subplots(2,4,figsize=(7.2,3.3),sharex=True,gridspec_kw=dict(hspace=.42,wspace=.28))
 for r,(i,l) in enumerate(((US,'Ultrasound'),('camera','Camera'))):
