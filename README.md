@@ -40,8 +40,9 @@ To repeat the ultrasound tests on 200 further patients with unchanged settings (
 | `intervals.py` | 95% confidence intervals across patients |
 | `error_sweep.py` | Main comparison for error rates from 0.1% to 5% |
 | `shuffle.py` | Mask stage qubit by qubit with the shuffle, and an eavesdropper who measures one stretch of both masks |
+| `mri.py` | Second dataset: the unchanged comparison on 200 brain MRI patients |
 | `complexity.py` | XOR operations per pixel and run time against image size (times depend on the computer) |
-| `figures.py` | Figures 1 to 6 and Supplementary Figures S1 to S5 |
+| `figures.py` | Figures 1 to 6 and Supplementary Figures S1 to S6 |
 | `confirm.py` | Compares the main and confirmation patients |
 
 ## Limits
@@ -52,4 +53,4 @@ To repeat the ultrasound tests on 200 further patients with unchanged settings (
 
 ## Licence
 
-Code: MIT. The image datasets are not part of this repository. The figures show resized and processed images from BUS-BRA (https://doi.org/10.5281/zenodo.8231412, CC BY 4.0) and general images distributed with scikit-image; these keep their own licences.
+Code: MIT. The image datasets are not part of this repository. The figures show resized and processed images from BUS-BRA (https://doi.org/10.5281/zenodo.8231412, CC BY 4.0), the brain tumor dataset of J. Cheng (https://doi.org/10.6084/m9.figshare.1512427.v8, CC BY 4.0) and general images distributed with scikit-image; these keep their own licences.

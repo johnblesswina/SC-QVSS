@@ -15,5 +15,6 @@ $PY src/loss_tolerant.py      # masks from arrived qubits: secrecy check, simula
 $PY src/intervals.py          # confidence intervals (Supplementary Table S3)
 $PY src/error_sweep.py        # comparison over a range of error rates (Supplementary Table S4)
 $PY src/shuffle.py            # why the mask qubits are shuffled (Supplementary Table S7)
-$PY src/complexity.py       # classical work and run time (Supplementary Table S10)
-$PY src/figures.py            # Figures 1-6, S1-S5
+$PY src/mri.py                # second dataset, brain MRI (Supplementary Table S9)
+$PY src/complexity.py       # classical work and run time (Supplementary Table S11)
+$PY src/figures.py            # Figures 1-6, S1-S6

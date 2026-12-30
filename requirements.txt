@@ -6,3 +6,4 @@ matplotlib==3.11.2
 qiskit==2.6.3
 qiskit-aer==0.18.4
 qiskit-ibm-runtime==0.53.0
+h5py==3.16.0

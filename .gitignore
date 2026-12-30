@@ -4,3 +4,5 @@ __pycache__/
 .DS_Store
 data/busbra/
 results*/visuals.npz
+data/brainmri/
+results*/mri.npz
